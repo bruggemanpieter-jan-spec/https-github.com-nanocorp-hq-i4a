@@ -1,0 +1,7 @@
+echo "# https-github.com-nanocorp-hq-i4a" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/bruggemanpieter-jan-spec/https-github.com-nanocorp-hq-i4a.git
+git push -u origin main
